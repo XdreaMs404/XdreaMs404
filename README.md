@@ -33,4 +33,4 @@ Most of this code is in private repositories (my own product, client work, an em
 - **Code and tools:** Python, SQL, JavaScript, C, Java, Git, Linux
 - **Engineering courses (IG2I):** C on Linux, Java, SQL, networks, neural networks, PLCs, control systems, operations research
 
-[LinkedIn](https://www.linkedin.com/in/alexis-hecquet-814b59350/) · [denichor.com](https://denichor.com)
+[LinkedIn](https://www.linkedin.com/in/alexis-hecquet/) · [denichor.com](https://denichor.com)
